@@ -17,7 +17,7 @@ The system aims to make blood donation coordination faster, more organized, and 
 ![Hospital Dashboard](hospital-dashboard.png)
 
 ### Admin Dashboard
-![Admin Dashboard](screenshots/admin-dashboard.png)
+![Admin Dashboard](admin-dashboard.png)
 
 
 ## ✨ Key Features
