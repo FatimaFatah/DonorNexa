@@ -247,7 +247,7 @@ Use these accounts only in a local testing environment. Never use the seeded cre
 
 **Project Name:** DonorNexa – Emergency Blood Donor Management System
 
-**Project Type:** Web Engineering / Course End Project (CEP)
+**Project Type:** Web Engineering / Complex Engineering Problem (CEP)
 
 **Purpose:** To improve emergency blood donation coordination by connecting hospitals with eligible blood donors through a centralized web-based platform.
 
