@@ -10,9 +10,8 @@ The system aims to make blood donation coordination faster, more organized, and 
 ### Homepage
 ![DonorNexa Homepage](homepage.png)
 
-
 ### Donor Dashboard
-![Donor Dashboard](screenshots/donor-dashboard.png)
+![Donor Dashboard](donor-dashboard.png)
 
 ### Hospital Dashboard
 ![Hospital Dashboard](screenshots/hospital-dashboard.png)
