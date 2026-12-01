@@ -4,6 +4,22 @@ DonorNexa is a web-based emergency blood donor management system developed to co
 
 The system aims to make blood donation coordination faster, more organized, and secure through role-based access and automated donor matching.
 
+
+## 📸 Project Screenshots
+
+### Homepage
+![DonorNexa Homepage](screenshots/homepage.png)
+
+### Donor Dashboard
+![Donor Dashboard](screenshots/donor-dashboard.png)
+
+### Hospital Dashboard
+![Hospital Dashboard](screenshots/hospital-dashboard.png)
+
+### Admin Dashboard
+![Admin Dashboard](screenshots/admin-dashboard.png)
+
+
 ## ✨ Key Features
 
 DonorNexa consists of four main modules:
