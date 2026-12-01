@@ -8,7 +8,8 @@ The system aims to make blood donation coordination faster, more organized, and 
 ## 📸 Project Screenshots
 
 ### Homepage
-![DonorNexa Homepage](screenshots/homepage.png)
+![DonorNexa Homepage](homepage.png)
+
 
 ### Donor Dashboard
 ![Donor Dashboard](screenshots/donor-dashboard.png)
