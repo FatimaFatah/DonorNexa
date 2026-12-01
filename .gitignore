@@ -1,0 +1,14 @@
+
+/config/db.php
+/logs/*
+!/logs/.gitkeep
+/public/uploads/photos/*
+!/public/uploads/photos/.htaccess
+/public/uploads/licences/*
+!/public/uploads/licences/.htaccess
+.env
+.env.*
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
